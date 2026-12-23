@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#12100e">
+  <meta name="description" content="Uma Maheshwar Katta builds Java and Python backend services, improves API and database performance, and develops applied AI systems.">
+  <meta property="og:title" content="Uma Maheshwar Katta — Backend Systems &amp; Applied AI">
+  <meta property="og:description" content="Projects in API performance, distributed services, and applied AI.">
+  <title>Uma Maheshwar Katta — Software Engineer, Backend Systems &amp; Applied AI</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="wrap masthead-inner">
+      <a href="#top" class="brand" aria-label="Uma Maheshwar Katta, home">
+        <span class="brand-mark" aria-hidden="true">U</span>
+        <span>Uma Maheshwar Katta</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Edit your name, headline, introduction, and career highlights here. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-figure" aria-hidden="true">
+        <img class="scene-poster" src="assets/sculpture.webp" alt="" width="1152" height="1008" fetchpriority="high">
+        <canvas class="scene" width="1152" height="1008"></canvas>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="label hero-role">Software Engineer <span aria-hidden="true">/</span> Backend Systems &amp; Applied AI</p>
+          <h1 id="hero-title"><span class="name-line"><span>Uma Maheshwar</span></span> <span class="name-line last-name"><span>Katta</span></span></h1>
+          <p class="hero-intro">I build and operate Java and Python services. My work spans API performance, database tuning, and the backend systems that support search and language models.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="action-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <button class="motion-toggle" type="button" aria-pressed="false" hidden>
+          <span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span>
+        </button>
+      </div>
+      <dl class="wrap highlights" aria-label="Career highlights">
+        <div><dt>56%</dt><dd>Lower p95 response time at Centene</dd></div>
+        <div><dt>1M+</dt><dd>Monthly transactions at Netcracker</dd></div>
+        <div><dt>40%</dt><dd>Less infrastructure recovery time at IU</dd></div>
+        <div><dt>6+ years</dt><dd>Software engineering experience</dd></div>
+      </dl>
+    </section>
+
+    <!-- Edit the case studies below. Each entry has one image in assets/. -->
+    <section id="projects" class="work" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading work-heading" data-reveal>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <div class="work-layout">
+          <div class="work-visual" aria-hidden="true">
+            <div class="work-stage">
+              <div class="work-stage-media"></div>
+              <div class="work-stage-caption">
+                <span class="work-stage-title"></span>
+                <span class="work-stage-count"></span>
+              </div>
+            </div>
+          </div>
+          <div class="work-list">
+            <article class="project" id="project-centene">
+              <img class="project-image" src="assets/art-centene.webp" alt="After optimization, p95 API response time was 44% of the original baseline." width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">API performance · Centene</p>
+                <h3>Faster APIs across four Spring Boot services</h3>
+                <p>Cut p95 response time by 56% by tuning PostgreSQL queries and adding Redis caching across services processing more than 500,000 records monthly.</p>
+                <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Redis</li><li>Kafka</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Built 15+ REST APIs for reporting workflows and integrated Kafka for asynchronous communication between services. Migrated three legacy Java modules to Docker, Kubernetes, and Helm, cutting deployment time from 40 to 15 minutes.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="project" id="project-api">
+              <img class="project-image" src="assets/art-api.webp" alt="" width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">API modernization · HathiTrust</p>
+                <h3>Modernizing HathiTrust’s catalog APIs</h3>
+                <p>Migrated Babel and Catalog endpoints from Perl and Scala to FastAPI, standardized their REST interfaces, and resolved discrepancies between UI and API results.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Solr</li><li>REST</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Implemented YAML-driven Solr queries and reconciled differences between results returned by the endpoints and those displayed in the UI.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="project" id="project-netcracker">
+              <img class="project-image" src="assets/art-netcracker.webp" alt="PostgreSQL query time dropped from 2.2 seconds to 900 milliseconds." width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">Distributed services · Netcracker</p>
+                <h3>Order management at 1M+ transactions a month</h3>
+                <p>Developed and maintained Java services handling more than one million monthly transactions at 99.9% uptime. Reduced PostgreSQL query time from 2.2 seconds to 900 milliseconds.</p>
+                <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Jenkins</li><li>Docker</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Tuned PostgreSQL indexes and execution plans. Added REST endpoints between inventory and order-management services, cutting integration response time by 25%.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="project" id="project-llm">
+              <img class="project-image" src="assets/art-llm.webp" alt="" width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">LLM infrastructure</p>
+                <h3>LLM access for secure research</h3>
+                <p>Connected a locally hosted Ollama service to research data through Model Context Protocol within IU’s Secure Enclave constraints.</p>
+                <ul class="tags" aria-label="Technologies"><li>Ollama</li><li>MCP</li><li>Linux</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Led the Ollama 0.6.6 integration with MCP so researchers could use language models and connect supported data sources inside the research environment.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="project" id="project-retrieval">
+              <img class="project-image" src="assets/art-search.webp" alt="" width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">Information retrieval</p>
+                <h3>Semantic search for digital libraries</h3>
+                <p>Built named-entity recognition and embedding pipelines to help researchers find corpus text by meaning and context.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>pgvector</li><li>Embeddings</li><li>RAG</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Used pgvector to support retrieval-augmented searches across library collections. <a href="#paper-retrieval">See the related manuscript</a>.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="project" id="project-ngrams">
+              <img class="project-image" src="assets/art-ngram.webp" alt="" width="960" height="600" decoding="async" loading="lazy">
+              <div class="project-copy">
+                <p class="label project-area">Research computing</p>
+                <h3>Multilingual n-gram extraction</h3>
+                <p>Engineered a bigram pipeline for more than 1.5 million documents on Indiana University’s Big Red 200 supercomputer.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>NLP</li><li>HPC</li><li>Corpus processing</li></ul>
+                <details>
+                  <summary>Project details <span aria-hidden="true"></span></summary>
+                  <p>Implemented five layers of NLP filtering to meet non-consumptive research requirements. <a href="#paper-ngrams">See the related manuscript</a>.</p>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Edit the bio, skills, and certifications here. -->
+    <section id="about" class="about paper-section" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div class="section-heading" data-reveal>
+          <p class="label">About</p>
+          <h2 id="about-title">Building backend systems for <em>production.</em></h2>
+        </div>
+        <div class="about-copy" data-reveal>
+          <p>I’m a software engineer at Indiana University’s HathiTrust Research Center, where I modernize APIs, operate Linux services, and build data pipelines for digital library research. I also develop semantic search and deploy local language models in secure research environments.</p>
+          <p>At Centene and Netcracker, I built Java services, optimized PostgreSQL queries, and improved deployments. I bring that experience to the backend infrastructure that keeps search and AI features reliable.</p>
+          <dl class="toolkit">
+            <div><dt>Languages &amp; frameworks</dt><dd>Java, Spring Boot, Python, FastAPI, REST, GraphQL</dd></div>
+            <div><dt>Data &amp; infrastructure</dt><dd>PostgreSQL, Redis, Kafka, Docker, Kubernetes, Linux</dd></div>
+            <div><dt>Applied AI</dt><dd>Ollama, RAG, embeddings, MCP</dd></div>
+            <div><dt>Certifications</dt><dd>AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE 8</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add or update jobs in this reverse-chronological list. -->
+    <section id="experience" class="experience paper-section" aria-labelledby="experience-title">
+      <div class="wrap experience-layout">
+        <div class="section-heading" data-reveal>
+          <h2 id="experience-title">Experience</h2>
+        </div>
+        <ol class="timeline">
+          <li data-reveal>
+            <p class="label"><time datetime="2024-12">Dec 2024</time> – Present</p>
+            <h3>Software Engineer</h3>
+            <p class="organization">Indiana University · HathiTrust Research Center</p>
+            <p>Modernized HathiTrust catalog APIs with FastAPI and built LLM and retrieval services for researchers. Stabilized Docker, Vault, and Nomad on Linux and cut infrastructure recovery time by 40%.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Ollama</li><li>pgvector</li><li>Nomad</li><li>HPC</li></ul>
+          </li>
+          <li data-reveal>
+            <p class="label"><time datetime="2024-02">Feb 2024</time> – <time datetime="2024-11">Nov 2024</time></p>
+            <h3>Software Development Engineer</h3>
+            <p class="organization">Centene Corporation</p>
+            <p>Built 15+ REST APIs and cut p95 response time by 56% through PostgreSQL tuning and Redis caching. Containerized three Java modules, bringing deployment time from 40 to 15 minutes.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Redis</li><li>Kafka</li><li>Kubernetes</li></ul>
+          </li>
+          <li data-reveal>
+            <p class="label"><time datetime="2023-03">Mar 2023</time> – <time datetime="2023-12">Dec 2023</time></p>
+            <h3>Apprentice</h3>
+            <p class="organization">Data Intensive Distributed Computing Laboratory</p>
+            <p>Cut preparation time from 10 to 4 hours for 1.5 TB of research data.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>GraphQL</li><li>Azure Cosmos DB</li></ul>
+          </li>
+          <li data-reveal>
+            <p class="label"><time datetime="2020-09">Sep 2020</time> – <time datetime="2022-07">Jul 2022</time></p>
+            <h3>Software Engineer</h3>
+            <p class="organization">Netcracker Technology</p>
+            <p>Maintained Java services that handled 1M+ monthly transactions at 99.9% uptime.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Jenkins</li></ul>
+          </li>
+          <li data-reveal>
+            <p class="label"><time datetime="2019-08">Aug 2019</time> – <time datetime="2020-06">Jun 2020</time></p>
+            <h3>Software Engineer Intern</h3>
+            <p class="organization">Netcracker Technology</p>
+            <p>Built Java REST endpoints and JDBC modules for inventory services.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring MVC</li><li>JDBC</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Edit degrees, manuscript status, paper titles, or research summaries here. -->
+    <section id="research" class="research" aria-labelledby="research-title">
+      <div class="wrap research-layout">
+        <div data-reveal>
+          <div class="section-heading">
+            <h2 id="research-title">Research &amp; <em>education</em></h2>
+          </div>
+          <dl class="education">
+            <div><dt>PhD in Technology – Artificial Intelligence</dt><dd>Southwest Baptist University (SBU)</dd></div>
+            <div><dt>M.S. in Computer Science and Engineering</dt><dd>University at Buffalo, SUNY</dd></div>
+          </dl>
+        </div>
+        <div class="papers">
+          <h3>Research manuscripts</h3>
+          <ol class="paper-list">
+            <li class="paper" id="paper-ngrams" data-reveal>
+              <p class="label">Co-author · 2026 manuscript</p>
+              <h4>Multilingual N-Gram Extraction for Non-Consumptive Analysis of Large Digital Library Collections</h4>
+              <p>Describes an HPC pipeline for extracting multilingual bigrams at corpus scale, with five layers of NLP filtering for non-consumptive analysis.</p>
+            </li>
+            <li class="paper" id="paper-retrieval" data-reveal>
+              <p class="label">Co-author · 2026 manuscript</p>
+              <h4>Named-Entity Recognition and Embedding Pipelines for Retrieval Across Digital Library Corpora</h4>
+              <p>Describes how named-entity recognition, vector embeddings, and pgvector support semantic retrieval across digital library collections.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edit your public contact details here. -->
+  <footer id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-main">
+        <div class="section-heading" data-reveal>
+          <p class="label">Contact</p>
+          <h2 id="contact-title">Let’s <em>talk.</em></h2>
+        </div>
+        <div class="contact-info" data-reveal>
+          <a id="email" class="email" href="mailto:umamaheshwarcp@gmail.com">umamaheshwarcp@gmail.com</a>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://www.linkedin.com/in/umamaheshwar299/">LinkedIn <span aria-hidden="true">↗</span></a>
+            <button id="copy-email" class="button button-quiet" type="button" hidden>Copy email</button>
+          </div>
+          <p id="copy-status" class="copy-status" role="status"></p>
+        </div>
+      </div>
+      <div class="footer-end">
+        <span>Uma Maheshwar Katta</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
